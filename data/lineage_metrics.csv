@@ -92,3 +92,34 @@ snapshot_date,openalex_id,display_name,works_count,cited_by_count,h_index,i10_in
 2026-11-23,A5083380821,B. Bruce Bare,63,980,15,25,0.0,University of Washington,0000-0002-1775-5333,Agricultural and Biological Sciences:78;Decision Sciences:21;Energy:18
 2026-11-23,A5089596136,Richard T. T. Forman,181,27976,57,81,4.0,Harvard University,,Environmental Science:227
 2026-11-23,A5100622586,Cen Chen,23,598,12,13,1.5,Centre Hospitalier de l’Université de Montréal,,Agricultural and Biological Sciences:14;Environmental Science:10
+2026-11-30,A5002751216,Rongxia Tiffany Li,8,88,5,3,0.0,University of Maine,,Agricultural and Biological Sciences:12;Energy:4;Computer Science:1;Social Sciences:1
+2026-11-30,A5004142371,Jianheng Zhao,30,241,11,11,3.167,University of Maine,0000-0003-0972-9941,Agricultural and Biological Sciences:52;Environmental Science:5
+2026-11-30,A5008427474,Douglas A. Maguire,143,5192,43,93,1.0,Oregon State University,0000-0001-7981-3589,Agricultural and Biological Sciences:266;Environmental Science:18
+2026-11-30,A5008534219,Matthew B. Russell,144,2512,27,63,2.25,Albany Technical College,0000-0002-7044-9650,Agricultural and Biological Sciences:249;Environmental Science:19
+2026-11-30,A5011502228,Aaron R. Weiskittel,374,8099,47,181,7.25,University of Maine,0000-0003-2534-4478,Agricultural and Biological Sciences:769;Environmental Science:47
+2026-11-30,A5011764238,Roy L. Taylor,29,278,7,7,0.0,Agriculture and Agri-Food Canada,,Agricultural and Biological Sciences:58
+2026-11-30,A5013894176,Alyssa R. Soucy,22,123,7,6,3.0,University of Maine,0000-0001-6029-6382,"Agricultural and Biological Sciences:14;Environmental Science:5;Social Sciences:4;Economics, Econometrics and Finance:3"
+2026-11-30,A5014938153,David W. Hann,109,3462,33,63,0.0,Oregon State University,,Agricultural and Biological Sciences:253;Environmental Science:6;Energy:5
+2026-11-30,A5019169531,Marcella A. Windmuller-Campione,90,647,16,25,2.875,University of Minnesota,0000-0002-6163-7158,Agricultural and Biological Sciences:105;Environmental Science:44
+2026-11-30,A5021743114,Emily J. Silver,18,279,5,5,0.0,Michigan State University,,Agricultural and Biological Sciences:17;Energy:7;Environmental Science:2
+2026-11-30,A5026864044,Ram K. Deo,15,212,7,7,1.0,Minnesota Department of Natural Resources,0000-0002-0639-814X,Agricultural and Biological Sciences:30;Environmental Science:9
+2026-11-30,A5029273802,Maren Granstrom,3,13,2,0,0.0,University of Maine,,Agricultural and Biological Sciences:8;Environmental Science:1
+2026-11-30,A5032944087,Brian J. Clough,11,161,6,5,0.0,University of Minnesota,0000-0003-2786-6309,Agricultural and Biological Sciences:31
+2026-11-30,A5034182530,Michael M. Bahe,2,13,1,1,0.0,University of Minnesota,,Environmental Science:4;Computer Science:1;Agricultural and Biological Sciences:1
+2026-11-30,A5036290087,Rongxia Li,104,3231,33,69,7.947,Centers for Disease Control and Prevention,0000-0003-0664-4803,"Chemistry:19;Pharmacology, Toxicology and Pharmaceutics:17;Biochemistry, Genetics and Molecular Biology:11;Medicine:8"
+2026-11-30,A5039937796,Aaron Meneghini,4,89,3,1,0.0,University of Maine,0000-0001-5442-3197,Environmental Science:4;Computer Science:3;Social Sciences:2
+2026-11-30,A5041714217,Baburam Rijal,23,204,8,8,2.0,Université du Québec à Rimouski,0000-0003-0499-7816,Agricultural and Biological Sciences:45;Energy:10;Environmental Science:4
+2026-11-30,A5042375477,Ella R. Gray,8,22,3,0,1.0,University of Minnesota,0000-0002-4576-3250,Agricultural and Biological Sciences:11;Environmental Science:9
+2026-11-30,A5048419864,Arun K. Bose,68,2481,26,45,9.067,Khulna University,0000-0001-8581-1651,Agricultural and Biological Sciences:77;Environmental Science:40;Earth and Planetary Sciences:16
+2026-11-30,A5048500579,Jereme Frank,20,391,11,12,33.5,Maine Department of Agriculture Conservation and Forestry,,Agricultural and Biological Sciences:41;Engineering:8
+2026-11-30,A5048787894,Jereme M. Frank,1,1,1,0,0.0,,,Engineering:2;Agricultural and Biological Sciences:1
+2026-11-30,A5060492016,Stephanie R. Patton,9,106,5,3,0.0,University of Minnesota,0000-0001-6843-0566,Environmental Science:8;Agricultural and Biological Sciences:3;Engineering:2
+2026-11-30,A5068181970,Rei Hayashi,7,107,4,3,0.0,University of Maine,,Agricultural and Biological Sciences:17;Environmental Science:1;Social Sciences:1
+2026-11-30,A5070465886,Mark Castle,7,96,4,4,0.0,US Forest Service,,Agricultural and Biological Sciences:18;Engineering:1;Earth and Planetary Sciences:1
+2026-11-30,A5070622186,Lucia Alejandra Fitts,12,162,6,6,7.0,University of Minnesota,0000-0003-3645-8710,Agricultural and Biological Sciences:16;Environmental Science:7
+2026-11-30,A5077229551,Sawyer S. Scherer,7,59,3,2,0.0,University of Minnesota,,Agricultural and Biological Sciences:11;Environmental Science:6
+2026-11-30,A5079806805,Trevor K Host,7,41,3,2,1.0,University of Minnesota,,Computer Science:8;Agricultural and Biological Sciences:6;Social Sciences:3
+2026-11-30,A5080567657,Joshua J. Puhlick,48,571,12,18,2.0,The Jones Center at Ichauway,0000-0002-6695-6238,Agricultural and Biological Sciences:92;Environmental Science:8
+2026-11-30,A5083380821,B. Bruce Bare,64,960,15,22,0.0,University of Washington,0000-0002-1775-5333,Agricultural and Biological Sciences:79;Decision Sciences:22;Energy:18
+2026-11-30,A5089596136,Richard T. T. Forman,181,26940,53,79,4.0,Harvard University,,Environmental Science:222
+2026-11-30,A5100622586,Cen Chen,23,598,12,13,1.5,Centre Hospitalier de l’Université de Montréal,,Agricultural and Biological Sciences:14;Environmental Science:10

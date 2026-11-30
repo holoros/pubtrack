@@ -12,3 +12,4 @@ run_id,author_id,started,finished,snapshot_date,origin,scholar_status,openalex_s
 11,weiskittel,2026-11-07T17:14:45+00:00,2026-11-07T17:14:47+00:00,2026-11-07,sync,skipped,ok,,,,293,
 12,weiskittel,2026-11-16T18:36:41+00:00,2026-11-16T18:36:47+00:00,2026-11-16,sync,ok,ok,serpapi,4,368,291,
 13,weiskittel,2026-11-23T20:16:54+00:00,2026-11-23T20:17:09+00:00,2026-11-23,sync,ok,ok,serpapi,4,370,292,
+14,weiskittel,2026-11-30T21:27:58+00:00,2026-11-30T21:28:05+00:00,2026-11-30,sync,ok,ok,serpapi,4,369,293,
